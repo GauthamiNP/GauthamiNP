@@ -1,19 +1,15 @@
-<h1 align="center">Hi 👋, I'm Gauthami Nonavinakere Prakash</h1>
-<h3 align="center">Aspiring Data Scientist & ML Engineer · MS CS @ Stevens</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gauthami-nonavinakere-prakash-83094631a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:gauthami.kumu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Great+Vibes&size=64&duration=3500&pause=100000&color=D4AF37&background=111111&center=true&vCenter=true&repeat=false&width=1000&height=170&lines=Gauthami+Nonavinakere+Prakash" alt="Gauthami Nonavinakere Prakash" />
 
 ---
 
 ### 🙋‍♀️ About Me
 
-- 🎓 Master's in Computer Science at **Stevens Institute of Technology** (Dec 2026)
-- 📊 Former **Sports Analyst at Hudl**
-- 🤖 Interested in Machine Learning, Computer Vision, and Predictive Modeling
-- 📍 Jersey City, NJ
+* 💻 Software Engineer & Full-Stack Developer who builds everything from web apps to games and graphics
+* 🎓 Master's in Computer Science at Stevens Institute of Technology (Dec 2026)
+* 🎓 B.E. in Computer Science & Engineering, K S School of Engineering and Management (2023)
+* 📊 Former Sports Analyst at Hudl; former Web Development Intern at SkillVertex
+* 🤖 Also into Machine Learning, Computer Vision, and Predictive Modeling
+* 📍 Jersey City, NJ
 
 ---
 
