@@ -57,4 +57,11 @@
 
 ---
 
+### 📄 Publications
+
+- **Smart Shoe for the Blind** — *IRJMETS*, May 2023. [DOI: 10.56726/IRJMETS38377](https://doi.org/10.56726/IRJMETS38377)
+  IoT-based shoe that detects obstacles with ultrasonic sensors and an Arduino Uno and warns visually impaired users with a buzzer.
+
+---
+
 <p align="center"><i>Thanks for visiting! Feel free to reach out. 😊</i></p>
