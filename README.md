@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gauthami-nonavinakere-prakash-83094631a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/GauthamiNP?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-D4AF37?style=for-the-badge&logo=github&logoColor=black" alt="All repositories" /></a>
+  <a href="https://gauthami-np-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge" alt="Portfolio" /></a>
 </p>
 
 ---
