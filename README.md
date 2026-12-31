@@ -29,14 +29,14 @@
 
 ### ⭐ Featured projects
 
-| Project | What it does | Measured result |
-|---|---|---|
-| **[GitContext](https://github.com/GauthamiNP/gitcontext)** · [Demo](https://gauthaminp.github.io/gitcontext/) | Answers questions about a codebase, with citations | Recall@5 of 0.96 on a 90-question retrieval test |
-| **[ResolveAI](https://github.com/GauthamiNP/resolveai)** · [Demo](https://gauthaminp.github.io/resolveai/) | Refund agent that keeps a human in the loop | Sent every risky case to a person in a 102-scenario test |
-| **[LLM Fine-Tuning Lab](https://github.com/GauthamiNP/llm-fine-tuning-lab)** · [Demo](https://llm-fine-tuning-lab.streamlit.app) | LoRA fine-tuning of Qwen3-0.6B for structured JSON | Exact match rose from 0.3% (5-shot) to 84.3% on 300 messages |
-| **[QueryLens](https://github.com/GauthamiNP/querylens)** · [Demo](https://gauthaminp.github.io/querylens/) | Plain-English questions turned into safe SQL | 38 of 44 test questions answered correctly |
-| **[Incident Analysis Platform](https://github.com/GauthamiNP/intelligent-incident-analysis-platform)** · [Demo](https://gauthaminp.github.io/intelligent-incident-analysis-platform/) | Detects failures and finds their root cause | Caught 16 of 16 injected failures, 10 seconds median |
-| **[Morrowtide](https://github.com/GauthamiNP/morrowtide)** · [Demo](https://morrowtide.onrender.com) | 30-day retail demand forecasting | 4.6% average miss over 12 test months |
+| Project | What it does | Measured result | Try it |
+|---|---|---|:---:|
+| **[GitContext](https://github.com/GauthamiNP/gitcontext)** | Answers questions about a codebase, with citations | Recall@5 of 0.96 on a 90-question retrieval test | [Demo](https://gauthaminp.github.io/gitcontext/) |
+| **[ResolveAI](https://github.com/GauthamiNP/resolveai)** | Refund agent that keeps a human in the loop | Sent every risky case to a person in a 102-scenario test | [Demo](https://gauthaminp.github.io/resolveai/) |
+| **[LLM Fine-Tuning Lab](https://github.com/GauthamiNP/llm-fine-tuning-lab)** | LoRA fine-tuning of Qwen3-0.6B for structured JSON | Exact match rose from 0.3% (5-shot) to 84.3% on 300 messages | [Demo](https://llm-fine-tuning-lab.streamlit.app) |
+| **[QueryLens](https://github.com/GauthamiNP/querylens)** | Plain-English questions turned into safe SQL | 38 of 44 test questions answered correctly | [Demo](https://gauthaminp.github.io/querylens/) |
+| **[Incident Analysis Platform](https://github.com/GauthamiNP/intelligent-incident-analysis-platform)** | Detects failures and finds their root cause | Caught 16 of 16 injected failures, 10 seconds median | [Demo](https://gauthaminp.github.io/intelligent-incident-analysis-platform/) |
+| **[Morrowtide](https://github.com/GauthamiNP/morrowtide)** | 30-day retail demand forecasting | 4.6% average miss over 12 test months | [Demo](https://morrowtide.onrender.com) |
 
 ---
 
@@ -49,7 +49,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [GitContext](https://github.com/GauthamiNP/gitcontext) | Ask questions about a codebase and get answers cited to the exact file, lines and commit | [Demo](https://gauthaminp.github.io/gitcontext/) |
 | [ResolveAI](https://github.com/GauthamiNP/resolveai) | Refund-resolution agent built on LangGraph, with a human approving the risky cases | [Demo](https://gauthaminp.github.io/resolveai/) |
 | [QueryLens](https://github.com/GauthamiNP/querylens) | Ask a database questions in plain English, with checked, read-only SQL | [Demo](https://gauthaminp.github.io/querylens/) |
@@ -69,7 +69,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [Machine Learning From Scratch](https://github.com/GauthamiNP/ml-from-scratch-lab) | Interactive lab of classic algorithms written in NumPy | [Demo](https://ml-from-scratch-lab.streamlit.app) |
 | [Morrowtide](https://github.com/GauthamiNP/morrowtide) | 30-day retail demand forecasting with ARIMA, Prophet and LSTM | [Demo](https://morrowtide.onrender.com) |
 | [Churnelyx](https://github.com/GauthamiNP/Churnelyx) | Customer churn prediction with explanations and a retention simulator | [Demo](https://churnelyx.onrender.com) |
@@ -84,7 +84,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [Model Deployment Platform](https://github.com/GauthamiNP/model-deployment-platform) | Runs ML models on Kubernetes with rollback, autoscaling and drift detection | [Video](https://github.com/GauthamiNP/model-deployment-platform/blob/main/docs/demo.mp4) |
 | [Incident Analysis Platform](https://github.com/GauthamiNP/intelligent-incident-analysis-platform) | Detects service failures, finds the root cause and drafts the postmortem | [Demo](https://gauthaminp.github.io/intelligent-incident-analysis-platform/) |
 | [Cloud Security Scanner](https://github.com/GauthamiNP/Cloud-Infrastructure-Security-Scanner) | Scans Terraform for security risks before deployment and suggests fixes | [Demo](https://gauthaminp.github.io/Cloud-Infrastructure-Security-Scanner/) |
@@ -98,7 +98,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [Automated Data Pipeline](https://github.com/GauthamiNP/automated-data-pipeline) | Daily air quality pipeline for twelve Indian cities on Airflow, dbt and PostgreSQL | [Demo](https://gauthaminp.github.io/automated-data-pipeline/) |
 | [Data Quality Platform](https://github.com/GauthamiNP/data-quality-engineering-platform) | Detects, explains and repairs problems in CSV and JSON datasets | [Demo](https://data-quality-engineering-platform.streamlit.app) |
 | [IPL Cricket 2008–2024](https://github.com/GauthamiNP/ipl-cricket-2008-2024) | 17 seasons of IPL cricket analysed in SQL, with a React and FastAPI website | [Demo](https://gauthaminp.github.io/ipl-cricket-2008-2024/) |
@@ -111,7 +111,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [CarMarket](https://github.com/GauthamiNP/CarMarket) | Used-car marketplace with listings, messaging and moderation (Stevens team project) | [Demo](https://carmarket-demo.onrender.com) |
 | [Online Shopping Website](https://github.com/GauthamiNP/online-shopping-website) | Front-end store for laptops and phones with search, cart and simulated checkout | [Demo](https://gauthaminp.github.io/online-shopping-website/) |
 | [Electricity Bill Management](https://github.com/GauthamiNP/electricity-bill-management-system) | PHP and MySQL billing system with admin and customer portals |  |
@@ -123,7 +123,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [Ludo for the Web](https://github.com/GauthamiNP/ludo-game-web) | Ludo for 2 to 4 players in plain JavaScript, with online rooms | [Demo](https://gauthaminp.github.io/ludo-game-web/) |
 | [Ludo in OpenGL](https://github.com/GauthamiNP/ludo-game-opengl-cpp) | The same board game in C++ with OpenGL and GLUT |  |
 | [Moving Train](https://github.com/GauthamiNP/moving-train-opengl) | Animated steam train and railway station, by day or night | [Demo](https://gauthaminp.github.io/moving-train-opengl/) |
@@ -135,7 +135,7 @@
 <br/>
 
 | Project | What it does | Try it |
-|---|---|---|
+|---|---|:---:|
 | [Smart Shoe for the Blind](https://github.com/GauthamiNP/smartshoe-iot) | Assistive wearable that warns about obstacles and shares live location |  |
 | [Cybersecurity Papers](https://github.com/GauthamiNP/cybersecurity-reports) | Papers on the Signal Protocol and on security planning for a small bank |  |
 
