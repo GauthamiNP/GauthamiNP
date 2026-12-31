@@ -23,7 +23,6 @@
 * 📊 Former Sports Analyst at **Hudl**
 * 🌐 Former Web Development Intern at **SkillVertex**
 * 🎓 B.E. in Computer Science & Engineering, **Visvesvaraya Technological University** (2023)
-* 🎓 M.S. in Computer Science, **Stevens Institute of Technology** (2026)
 
 ---
 
